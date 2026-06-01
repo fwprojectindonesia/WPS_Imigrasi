@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Workshop Public Speaking - Imigrasi</title>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<style>
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  overflow: hidden;
+  background: #0f172a;
+}
+
+.slide {
+  width: 100vw;
+  height: 100vh;
+  display: none;
+  padding: 60px;
+  box-sizing: border-box;
+}
+
+.active {
+  display: block;
+}
+
+/* SLIDE STYLE */
+.slide.dark {
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  color: white;
+}
+
+.slide.light {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 22px;
+  margin-top: 20px;
+  opacity: 0.9;
+}
+
+.box {
+  background: white;
+  color: #0f172a;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 20px;
+  width: 30%;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.center {
+  text-align: center;
+}
+
+.big {
+  font-size: 64px;
+  font-weight: bold;
+}
+
+.nav {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  background: #1e40af;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- SLIDE 1 -->
+<div class="slide dark active">
+  <div class="title">WORKSHOP PUBLIC SPEAKING</div>
+  <div class="subtitle">
+    Melayani dengan Ramah, Profesional, dan Berorientasi Kepuasan Masyarakat
+  </div>
+
+  <div style="margin-top:80px;">
+    Direktorat Jenderal Imigrasi<br>
+    Kantor Imigrasi Kelas I TPI Jember
+  </div>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="slide light">
+  <div class="title">Ice Breaking</div>
+  <div class="subtitle">Refleksi Pengalaman Pelayanan</div>
+
+  <div class="row">
+    <div class="box">Pernahkah Anda dilayani dengan buruk?</div>
+    <div class="box">Apa yang membuat pelayanan terasa menyenangkan?</div>
+    <div class="box">Bagaimana jika Anda di posisi petugas?</div>
+  </div>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="slide dark center">
+  <div class="title">Realita Pelayanan Publik</div>
+  <div class="row">
+    <div>
+      <div class="big">68%</div>
+      <div>Masyarakat pernah kecewa</div>
+    </div>
+    <div>
+      <div class="big">3x</div>
+      <div>Lebih cepat viral negatif</div>
+    </div>
+    <div>
+      <div class="big">1</div>
+      <div>Interaksi bisa mengubah segalanya</div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="slide light">
+  <div class="title">Kenapa Public Speaking Penting?</div>
+
+  <div class="subtitle">
+    Anda adalah wajah negara di mata masyarakat dan WNA
+  </div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li>Melayani pembuatan paspor</li>
+    <li>Menjelaskan prosedur imigrasi</li>
+    <li>Menangani komplain masyarakat</li>
+    <li>Berinteraksi dengan WNA</li>
+  </ul>
+</div>
+
+<!-- SLIDE 5 -->
+<div class="slide dark">
+  <div class="title">Peran Strategis Anda</div>
+
+  <div class="row">
+    <div class="box">Pelayan Publik</div>
+    <div class="box">Duta Negara</div>
+    <div class="box">Komunikator</div>
+  </div>
+</div>
+
+<!-- SLIDE 6 -->
+<div class="slide light">
+  <div class="title">Tantangan di Lapangan</div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li>Masyarakat tidak sabar</li>
+    <li>Dokumen tidak lengkap</li>
+    <li>Komplain tinggi</li>
+    <li>Tekanan kerja tinggi</li>
+  </ul>
+</div>
+
+<!-- SLIDE 7 -->
+<div class="slide dark">
+  <div class="title">Apa Itu Public Speaking?</div>
+  <div class="subtitle">
+    Bukan sekadar berbicara, tetapi kemampuan menyampaikan pesan dengan jelas, percaya diri, dan berdampak
+  </div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li>Berbicara dengan struktur yang jelas</li>
+    <li>Menyampaikan informasi dengan mudah dipahami</li>
+    <li>Membangun kepercayaan masyarakat</li>
+    <li>Mengendalikan emosi saat berkomunikasi</li>
+  </ul>
+</div>
+
+<!-- SLIDE 8 -->
+<div class="slide light">
+  <div class="title">Kesalahan Umum Petugas</div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li>Berbicara terlalu cepat</li>
+    <li>Nada suara datar (tidak ramah)</li>
+    <li>Kurang kontak mata</li>
+    <li>Bahasa terlalu teknis</li>
+    <li>Terkesan terburu-buru</li>
+  </ul>
+</div>
+
+<!-- SLIDE 9 -->
+<div class="slide dark">
+  <div class="title">Dampak Komunikasi Buruk</div>
+
+  <div class="row">
+    <div class="box">Komplain meningkat</div>
+    <div class="box">Antrian semakin lama</div>
+    <div class="box">Citra instansi menurun</div>
+  </div>
+</div>
+
+<!-- SLIDE 10 -->
+<div class="slide light">
+  <div class="title">Prinsip Komunikasi Efektif</div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li><b>Jelas</b> → tidak berbelit</li>
+    <li><b>Singkat</b> → langsung ke inti</li>
+    <li><b>Empati</b> → memahami kondisi pemohon</li>
+    <li><b>Sopan</b> → tetap profesional</li>
+  </ul>
+</div>
+
+<!-- SLIDE 11 -->
+<div class="slide dark">
+  <div class="title">Teknik Vokal</div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li>Volume: cukup terdengar</li>
+    <li>Intonasi: tidak monoton</li>
+    <li>Kecepatan: tidak terlalu cepat</li>
+    <li>Artikulasi: jelas setiap kata</li>
+  </ul>
+</div>
+
+<!-- SLIDE 12 -->
+<div class="slide light">
+  <div class="title">Bahasa Tubuh</div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li>Kontak mata dengan pemohon</li>
+    <li>Senyum yang tulus</li>
+    <li>Postur tubuh tegap</li>
+    <li>Gerakan tangan yang wajar</li>
+  </ul>
+</div>
+
+<!-- SLIDE 13 -->
+<div class="slide dark">
+  <div class="title">Studi Kasus: Pemohon Emosi</div>
+
+  <div class="subtitle">
+    Situasi nyata di kantor imigrasi
+  </div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li>Dokumen tidak lengkap</li>
+    <li>Pemohon marah karena ditolak</li>
+    <li>Antrian panjang</li>
+  </ul>
+</div>
+
+<!-- SLIDE 14 -->
+<div class="slide light">
+  <div class="title">Cara Menangani</div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li>Dengarkan tanpa memotong</li>
+    <li>Tunjukkan empati</li>
+    <li>Gunakan nada tenang</li>
+    <li>Berikan solusi jelas</li>
+  </ul>
+</div>
+
+<!-- SLIDE 15 -->
+<div class="slide dark center">
+  <div class="title">Kunci Utama</div>
+
+  <div class="big">EMPATI + KOMUNIKASI</div>
+
+  <div class="subtitle">
+    Pelayanan bukan hanya prosedur, tetapi pengalaman
+  </div>
+</div>
+
+<!-- SLIDE 16 -->
+<div class="slide light">
+  <div class="title">Framework Komunikasi Profesional</div>
+
+  <div class="row">
+    <div class="box"><b>OPENING</b><br>Sapa & bangun koneksi</div>
+    <div class="box"><b>EXPLAIN</b><br>Jelaskan dengan jelas</div>
+    <div class="box"><b>CLOSE</b><br>Pastikan pemahaman</div>
+  </div>
+</div>
+
+<!-- SLIDE 17 -->
+<div class="slide dark">
+  <div class="title">Contoh Script Pelayanan Paspor</div>
+
+  <div class="subtitle">Versi Profesional</div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li>“Selamat pagi Bapak/Ibu, ada yang bisa kami bantu?”</li>
+    <li>“Baik, untuk pembuatan paspor, mohon siapkan KTP, KK, dan dokumen pendukung”</li>
+    <li>“Kami akan bantu prosesnya, mohon ditunggu ya”</li>
+  </ul>
+</div>
+
+<!-- SLIDE 18 -->
+<div class="slide light">
+  <div class="title">Yang Harus Dihindari</div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li>“Kurang lengkap, ulang lagi” ❌</li>
+    <li>“Baca saja di sana” ❌</li>
+    <li>“Sudah aturan” ❌</li>
+  </ul>
+
+  <div class="subtitle" style="margin-top:30px;">
+    ➜ Ganti dengan bahasa yang SOLUTIF
+  </div>
+</div>
+
+<!-- SLIDE 19 -->
+<div class="slide dark">
+  <div class="title">Teknik Empati (POWERFUL)</div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li>“Saya memahami Bapak/Ibu merasa kecewa”</li>
+    <li>“Kami mengerti ini penting bagi Anda”</li>
+    <li>“Mari kita cari solusi bersama”</li>
+  </ul>
+</div>
+
+<!-- SLIDE 20 -->
+<div class="slide light">
+  <div class="title">Roleplay: Pemohon Marah</div>
+
+  <div class="box" style="width:100%;">
+    Pemohon: “Saya sudah jauh-jauh datang, kok ditolak?!”
+  </div>
+
+  <div class="subtitle" style="margin-top:20px;">
+    ➜ Bagaimana respon Anda?
+  </div>
+</div>
+
+<!-- SLIDE 21 -->
+<div class="slide dark">
+  <div class="title">Jawaban Profesional</div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li>“Mohon maaf atas ketidaknyamanannya”</li>
+    <li>“Kami memahami situasi Bapak/Ibu”</li>
+    <li>“Izinkan kami jelaskan solusinya”</li>
+  </ul>
+</div>
+
+<!-- SLIDE 22 -->
+<div class="slide light">
+  <div class="title">Teknik 3A</div>
+
+  <div class="row">
+    <div class="box"><b>ACKNOWLEDGE</b><br>Akui perasaan</div>
+    <div class="box"><b>APOLOGIZE</b><br>Sampaikan maaf</div>
+    <div class="box"><b>ACT</b><br>Beri solusi</div>
+  </div>
+</div>
+
+<!-- SLIDE 23 -->
+<div class="slide dark">
+  <div class="title">Komunikasi dengan WNA</div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li>Gunakan bahasa Inggris sederhana</li>
+    <li>Hindari istilah teknis</li>
+    <li>Gunakan gesture membantu</li>
+    <li>Pastikan mereka mengerti</li>
+  </ul>
+</div>
+
+<!-- SLIDE 24 -->
+<div class="slide light">
+  <div class="title">Contoh Bahasa Inggris</div>
+
+  <ul style="margin-top:30px; font-size:20px;">
+    <li>“Please prepare your passport and documents”</li>
+    <li>“You need to complete this requirement”</li>
+    <li>“We will help you with the process”</li>
+  </ul>
+</div>
+
+<!-- SLIDE 25 -->
+<div class="slide dark center">
+  <div class="title">Closing</div>
+
+  <div class="big">ANDA ADALAH WAJAH NEGARA</div>
+
+  <div class="subtitle">
+    Cara Anda berbicara = citra Indonesia
+  </div>
+</div>
+<!-- NAVIGATION -->
+<div class="nav">
+  <button onclick="prevSlide()">Prev</button>
+  <button onclick="nextSlide()">Next</button>
+</div>
+
+<script>
+let current = 0;
+const slides = document.querySelectorAll(".slide");
+
+function showSlide(index) {
+  slides.forEach(s => s.classList.remove("active"));
+  slides[index].classList.add("active");
+
+  // GSAP Animation
+  gsap.from(".active .title", { y: -50, opacity: 0, duration: 0.6 });
+  gsap.from(".active .subtitle", { y: 30, opacity: 0, duration: 0.6, delay: 0.2 });
+  gsap.from(".active .box, .active li", {
+    opacity: 0,
+    y: 30,
+    stagger: 0.1,
+    delay: 0.4
+  });
+}
+
+function nextSlide() {
+  current = (current + 1) % slides.length;
+  showSlide(current);
+}
+
+function prevSlide() {
+  current = (current - 1 + slides.length) % slides.length;
+  showSlide(current);
+}
+
+// INIT
+showSlide(0);
+
+// Keyboard navigation
+document.addEventListener("keydown", e => {
+  if (e.key === "ArrowRight") nextSlide();
+  if (e.key === "ArrowLeft") prevSlide();
+});
+</script>
+
+</body>
+</html>
